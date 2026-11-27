@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "beatriz-valente",
+    "nome": "Dra. Beatriz Valente",
+    "primeiro": "Beatriz",
+    "foto": "beatriz.webp",
+    "especialidade": "clinica-medica",
+    "titulo": "Clínica médica · Diretora técnica",
+    "crm": "CRM/RS 00.001",
+    "rqe": "RQE 00.001",
+    "formacao": "Medicina pela UFRGS. Residência em Clínica Médica.",
+    "frase": "Escutar com calma ainda é o melhor exame."
+  },
+  {
+    "slug": "livia-andrade",
+    "nome": "Dra. Lívia Andrade",
+    "primeiro": "Lívia",
+    "foto": "livia.webp",
+    "especialidade": "cardiologia",
+    "titulo": "Cardiologista",
+    "crm": "CRM/RS 00.002",
+    "rqe": "RQE 00.002",
+    "formacao": "Medicina pela UFCSPA. Residência em Cardiologia.",
+    "frase": "Prevenção começa muito antes do primeiro sintoma."
+  },
+  {
+    "slug": "carolina-lima",
+    "nome": "Dra. Carolina Lima",
+    "primeiro": "Carolina",
+    "foto": "carolina.webp",
+    "especialidade": "dermatologia",
+    "titulo": "Dermatologista",
+    "crm": "CRM/RS 00.003",
+    "rqe": "RQE 00.003",
+    "formacao": "Medicina pela PUCRS. Residência em Dermatologia.",
+    "frase": "A pele conta muita coisa. Eu presto atenção."
+  },
+  {
+    "slug": "joana-nascimento",
+    "nome": "Dra. Joana Nascimento",
+    "primeiro": "Joana",
+    "foto": "joana.webp",
+    "especialidade": "ginecologia",
+    "titulo": "Ginecologista e obstetra",
+    "crm": "CRM/RS 00.004",
+    "rqe": "RQE 00.004",
+    "formacao": "Medicina pela UFRGS. Residência em Ginecologia e Obstetrícia.",
+    "frase": "Toda pergunta cabe na consulta."
+  },
+  {
+    "slug": "daniel-okuma",
+    "nome": "Dr. Daniel Okuma",
+    "primeiro": "Daniel",
+    "foto": "daniel.webp",
+    "especialidade": "pediatria",
+    "titulo": "Pediatra",
+    "crm": "CRM/RS 00.005",
+    "rqe": "RQE 00.005",
+    "formacao": "Medicina pela UFPel. Residência em Pediatria.",
+    "frase": "Criança tranquila, família tranquila."
+  },
+  {
+    "slug": "pedro-amaral",
+    "nome": "Dr. Pedro Amaral",
+    "primeiro": "Pedro",
+    "foto": "pedro.webp",
+    "especialidade": "ortopedia",
+    "titulo": "Ortopedista e traumatologista",
+    "crm": "CRM/RS 00.006",
+    "rqe": "RQE 00.006",
+    "formacao": "Medicina pela UFSM. Residência em Ortopedia e Traumatologia.",
+    "frase": "O objetivo é você voltar a se mexer sem medo."
+  },
+  {
+    "slug": "tiago-mendes",
+    "nome": "Dr. Tiago Mendes",
+    "primeiro": "Tiago",
+    "foto": "tiago.webp",
+    "especialidade": "endocrinologia",
+    "titulo": "Endocrinologista",
+    "crm": "CRM/RS 00.007",
+    "rqe": "RQE 00.007",
+    "formacao": "Medicina pela UFCSPA. Residência em Endocrinologia e Metabologia.",
+    "frase": "Metas pequenas, todo mês. Funciona."
+  }
+]

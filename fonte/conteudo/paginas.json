@@ -1,0 +1,60 @@
+{
+  "inicio": {
+    "seo_titulo": "Fôlego Clínica Médica | 7 especialidades no Moinhos de Vento, Porto Alegre",
+    "seo_descricao": "Cardiologia, dermatologia, ginecologia, pediatria, ortopedia, endocrinologia e clínica médica no mesmo endereço em Porto Alegre. Agende pelo WhatsApp.",
+    "palavra": "RESPIRA",
+    "titulo": "Clínica médica no Moinhos de Vento, em Porto Alegre. Sete especialidades no mesmo endereço.",
+    "frase": "Especialista em até 5 dias úteis. Exames no mesmo prédio. Você só precisa respirar.",
+    "esp_titulo": "O corpo inteiro num só endereço.",
+    "passos_titulo": "Marcar consulta não devia cansar.",
+    "passos": [
+      { "titulo": "Manda um oi", "texto": "Pelo WhatsApp ou telefone. A recepção responde em minutos, no horário de atendimento." },
+      { "titulo": "Escolhe o horário", "texto": "Consulta com especialista em até 5 dias úteis, de manhã, à tarde ou no sábado." },
+      { "titulo": "Respira", "texto": "A gente lembra você na véspera. Exames de rotina, no mesmo prédio." }
+    ],
+    "equipe_titulo": "Sete médicos. Nome, CRM e RQE à mostra."
+  },
+  "sobre": {
+    "seo_titulo": "Sobre a clínica | Fôlego Clínica Médica, Porto Alegre",
+    "seo_descricao": "Desde 2011 no Moinhos de Vento: consulta sem pressa, exames no mesmo prédio e médicos com nome e registro à mostra.",
+    "titulo": "Uma clínica pra você não perder o fôlego.",
+    "lead": "A Fôlego nasceu da ideia simples de que cuidar da saúde não pode ser mais cansativo que a doença. Por isso, juntamos sete especialidades no mesmo prédio, com uma recepção que responde.",
+    "revela": "Desde 2011 no Moinhos de Vento.",
+    "numeros": [
+      { "valor": "2011", "rotulo": "ano em que abrimos" },
+      { "valor": "7", "rotulo": "especialidades" },
+      { "valor": "5", "rotulo": "dias úteis até o especialista" },
+      { "valor": "40", "rotulo": "minutos por consulta" }
+    ],
+    "principios_titulo": "Três coisas que não negociamos.",
+    "principios": [
+      { "titulo": "Consulta com tempo", "texto": "40 minutos na primeira consulta. Dá para contar a história inteira e sair sem dúvida." },
+      { "titulo": "Tudo no mesmo prédio", "texto": "Eletrocardiograma e coleta de exames de rotina no 2º andar. Sem atravessar a cidade." },
+      { "titulo": "Médico com nome e registro", "texto": "Cada profissional aparece com CRM e RQE. Você sabe com quem vai falar antes de chegar." }
+    ]
+  },
+  "especialidades": {
+    "seo_titulo": "Especialidades | Fôlego Clínica Médica, Porto Alegre",
+    "seo_descricao": "Clínica médica, cardiologia, dermatologia, ginecologia, pediatria, ortopedia e endocrinologia no Moinhos de Vento. Veja quando procurar cada uma.",
+    "titulo": "Sete especialidades. Um endereço.",
+    "lead": "Escolha pelo que você está sentindo. Se ficar em dúvida, comece pela clínica médica: a Dra. Beatriz encaminha você aqui dentro mesmo."
+  },
+  "equipe": {
+    "seo_titulo": "Equipe médica | Fôlego Clínica Médica, Porto Alegre",
+    "seo_descricao": "Conheça os médicos da Fôlego: nome, especialidade, CRM e RQE de cada um. Agende direto com quem vai atender você.",
+    "titulo": "Quem cuida de você.",
+    "lead": "Sete médicos, cada um com nome, CRM e RQE à mostra. Agende direto com quem vai atender você."
+  },
+  "contato": {
+    "seo_titulo": "Contato e agendamento | Fôlego Clínica Médica, Porto Alegre",
+    "seo_descricao": "Agende pelo WhatsApp ou telefone. Rua Mostardeiro, Moinhos de Vento, Porto Alegre. Segunda a sexta das 7h às 20h e sábado das 8h às 13h.",
+    "titulo": "Fala com a gente.",
+    "lead": "Preencha em 20 segundos e a mensagem abre pronta no WhatsApp da recepção.",
+    "faq": [
+      { "p": "Vocês atendem convênio?", "r": "Sim, os principais planos de saúde, além de consulta particular. Confirme o seu plano com a recepção antes de agendar." },
+      { "p": "O que levar na primeira consulta?", "r": "Documento com foto, carteirinha do plano (se tiver) e exames recentes. Uma lista dos remédios que você usa ajuda muito." },
+      { "p": "Fazem exames na clínica?", "r": "Eletrocardiograma e coleta de exames de rotina, no 2º andar. Exames de imagem são encaminhados para laboratórios parceiros." },
+      { "p": "Como remarcar ou cancelar?", "r": "Pelo mesmo WhatsApp, até 24 horas antes. Assim o horário fica livre para outro paciente." }
+    ]
+  }
+}

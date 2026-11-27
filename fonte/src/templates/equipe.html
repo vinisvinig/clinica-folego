@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% from "_partes.html" import recorte, chamada %}
+{% block conteudo %}
+{% set t = p.equipe %}
+<section class="topo pad">
+  <div class="circulo topo-circulo topo-pessoa" aria-hidden="true"><img src="{{ raiz }}assets/img/{{ diretor.foto }}" alt="" decoding="async"></div>
+  <p class="rotulo">Equipe médica</p>
+  <h1 class="topo-titulo">{{ t.titulo }}</h1>
+  <p class="topo-lead">{{ t.lead }}</p>
+</section>
+
+<div class="filtro pad" role="group" aria-label="Filtrar por especialidade">
+  <button type="button" class="chip" aria-pressed="true" data-filtro="">Todos</button>
+  {% for e in esp %}<button type="button" class="chip" aria-pressed="false" data-filtro="{{ e.slug }}">{{ e.nome }}</button>{% endfor %}
+</div>
+
+<ul class="cards pad" role="list">
+  {% for m in equipe %}
+  <li class="card" id="{{ m.slug }}" data-esp="{{ m.especialidade }}">
+    {{ recorte(m, raiz, 'card-foto') }}
+    <div class="card-texto">
+      <p class="card-esp">{{ m.titulo }}</p>
+      <h2 class="card-nome">{{ m.nome }}</h2>
+      <p class="card-reg">{{ m.crm }} · {{ m.rqe }}</p>
+      <p class="card-frase">“{{ m.frase }}”</p>
+      <p class="card-form">{{ m.formacao }}</p>
+      <a class="btn btn-noite" href="{{ raiz }}contato/?esp={{ m.especialidade }}" data-wa="Olá! Gostaria de agendar uma consulta com {{ m.nome }}.">Agendar com {{ m.primeiro }}</a>
+    </div>
+  </li>
+  {% endfor %}
+  <li class="card card-cta" data-esp="">
+    <h2>Não sabe com quem marcar?</h2>
+    <div>
+      <p>Conta o que você está sentindo. A recepção indica o médico certo, sem você precisar adivinhar a especialidade.</p>
+    </div>
+    <a class="btn btn-coral btn-grande" href="{{ raiz }}contato/" data-wa="Olá! Não sei com qual médico marcar. Podem me ajudar?">Pedir ajuda pelo WhatsApp <span aria-hidden="true">→</span></a>
+  </li>
+</ul>
+
+{{ chamada(c, raiz) }}
+{% endblock %}

@@ -1,0 +1,50 @@
+{
+  "nome": "Fôlego",
+  "nome_completo": "Fôlego Clínica Médica",
+  "slogan": "Respira. A gente cuida do resto.",
+  "cidade": "Porto Alegre",
+  "uf": "RS",
+  "bairro": "Moinhos de Vento",
+  "endereco": "Rua Mostardeiro, 1180",
+  "complemento": "2º e 3º andar",
+  "cep": "90430-000",
+  "geo": {
+    "lat": -30.0262,
+    "lng": -51.2021
+  },
+  "telefone": "(51) 3000-0000",
+  "telefone_link": "+555130000000",
+  "whatsapp": "",
+  "whatsapp_exibicao": "(51) 90000-0000",
+  "email": "contato@folegoclinica.com.br",
+  "instagram": "folegoclinica",
+  "horarios": [
+    {
+      "dias": "Segunda a sexta",
+      "horas": "7h às 20h",
+      "abre": "07:00",
+      "fecha": "20:00",
+      "schema": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ]
+    },
+    {
+      "dias": "Sábado",
+      "horas": "8h às 13h",
+      "abre": "08:00",
+      "fecha": "13:00",
+      "schema": [
+        "Saturday"
+      ]
+    }
+  ],
+  "fundacao": "2011",
+  "diretor_tecnico": "beatriz-valente",
+  "destaque_inicio": "livia-andrade",
+  "url": "https://vinisvinig.github.io/clinica-folego/",
+  "aviso": "Site conceito para portfólio. Clínica, médicos, CRMs e endereço são fictícios."
+}

@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% from "_partes.html" import ecg, recorte, chamada %}
+{% block preload %}<link rel="preload" as="image" fetchpriority="high" imagesrcset="{{ raiz }}assets/img/{{ destaque.foto | replace('.webp', '-m.webp') }} 600w, {{ raiz }}assets/img/{{ destaque.foto }} 933w" imagesizes="(max-width: 760px) 92vw, 40vw">{% endblock %}
+{% block conteudo %}
+{% set t = p.inicio %}
+<section class="hero">
+  <div class="hero-palco">
+    <div class="circulo hero-circulo" aria-hidden="true"><span class="halo"></span><span class="halo halo-2"></span></div>
+    <p class="hero-palavra" aria-hidden="true">{% for l in t.palavra %}<span style="--i:{{ loop.index0 - (t.palavra | length - 1) / 2 }}">{{ l }}</span>{% endfor %}</p>
+    <img class="hero-medica" src="{{ raiz }}assets/img/{{ destaque.foto }}" srcset="{{ raiz }}assets/img/{{ destaque.foto | replace('.webp', '-m.webp') }} 600w, {{ raiz }}assets/img/{{ destaque.foto }} 933w" sizes="(max-width: 760px) 92vw, 40vw" alt="{{ destaque.nome }}, {{ destaque.titulo | lower }} da Fôlego" fetchpriority="high" decoding="async">
+    <a class="hero-ficha" href="{{ raiz }}equipe/#{{ destaque.slug }}">
+      <b>{{ destaque.nome }}</b>
+      <span>{{ destaque.titulo }} · {{ destaque.crm }}</span>
+    </a>
+  </div>
+  <div class="hero-texto pad">
+    <h1>{{ t.titulo }}</h1>
+    <div class="acoes">
+      <a class="btn btn-coral btn-grande" href="{{ raiz }}contato/" data-wa="Olá! Gostaria de agendar uma consulta.">Agendar consulta <span aria-hidden="true">→</span></a>
+      <a class="link-seta" href="{{ raiz }}especialidades/">Ver especialidades</a>
+    </div>
+  </div>
+  <div class="hero-sinais pad" aria-hidden="true">
+    <div class="respiro"><span class="r-in">inspira</span><span class="r-out">solta</span></div>
+    <div class="ecg-mini">{{ ecg(4) }}<span><b class="bpm">72</b> bpm</span></div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true">
+  <div class="faixa-trilho">
+    {% for _ in range(2) %}<div class="faixa-grupo">{% for e in esp %}<span>{{ e.nome }}</span>{{ ecg(1, 'faixa-ecg') }}{% endfor %}</div>{% endfor %}
+  </div>
+</div>
+
+<section class="frase pad">
+  <p class="frase-texto" data-palavras>{{ t.frase }}</p>
+</section>
+
+<section class="esp-home pad" aria-labelledby="esp-t">
+  <header class="sec-topo">
+    <p class="rotulo">Especialidades</p>
+    <h2 id="esp-t" class="titulo-sec">{{ t.esp_titulo }}</h2>
+  </header>
+  <ul class="tiles" role="list">
+    {% for e in esp %}{% set m = medico_de[e.slug] %}
+    <li>
+      <a class="tile" href="{{ raiz }}especialidades/#{{ e.slug }}">
+        <span class="tile-topo"><b>{{ '%02d' % loop.index }}</b><span>Sala {{ e.sala }}</span></span>
+        {{ recorte(m, raiz, 'tile-foto', pequena=true) }}
+        <span class="tile-base">
+          <strong>{{ e.nome }}</strong>
+          <span>{{ e.curto }}</span>
+        </span>
+      </a>
+    </li>
+    {% endfor %}
+    <li>
+      <a class="tile tile-cta" href="{{ raiz }}contato/" data-wa="Olá! Não sei qual especialidade procurar. Podem me ajudar?">
+        <span class="tile-topo"><b>?</b></span>
+        <span class="tile-base"><strong>Não sabe por onde começar?</strong><span>Conta o que está sentindo e a recepção indica.</span></span>
+        <span class="tile-seta" aria-hidden="true">→</span>
+      </a>
+    </li>
+  </ul>
+</section>
+
+<section class="passos pad" aria-labelledby="passos-t">
+  <h2 id="passos-t" class="titulo-sec">{{ t.passos_titulo }}</h2>
+  <ol class="passos-lista">
+    {% for s in t.passos %}
+    <li class="revela"><span class="passo-num" aria-hidden="true"><i></i>{{ loop.index }}</span><h3>{{ s.titulo }}</h3><p>{{ s.texto }}</p></li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="time" aria-labelledby="time-t">
+  <div class="pad">
+    <h2 id="time-t" class="titulo-sec">{{ t.equipe_titulo }}</h2>
+  </div>
+  <ul class="time-fila" role="list">
+    {% for m in equipe %}
+    <li><a href="{{ raiz }}equipe/#{{ m.slug }}" class="cabeca">{{ recorte(m, raiz, 'cabeca-foto', pequena=true) }}<span class="cabeca-nome"><b>{{ m.nome }}</b>{{ m.titulo }}</span></a></li>
+    {% endfor %}
+  </ul>
+  <div class="pad"><a class="link-seta link-claro" href="{{ raiz }}equipe/">Conhecer a equipe</a></div>
+</section>
+
+{{ chamada(c, raiz) }}
+{% endblock %}

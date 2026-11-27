@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% from "_partes.html" import recorte, chamada %}
+{% block conteudo %}
+{% set t = p.sobre %}
+<section class="topo pad">
+  <div class="circulo topo-circulo topo-foto" aria-hidden="true"><img src="{{ raiz }}assets/img/recepcao.webp" alt="" decoding="async"></div>
+  <p class="rotulo">Sobre a clínica</p>
+  <h1 class="topo-titulo">{{ t.titulo }}</h1>
+  <p class="topo-lead">{{ t.lead }}</p>
+</section>
+
+<section class="revela-foto" aria-label="Recepção da clínica">
+  <div class="revela-fixo">
+    <img src="{{ raiz }}assets/img/recepcao.webp" alt="Recepção da Fôlego, com cadeiras azuis e luz natural" loading="lazy" decoding="async">
+    <p class="revela-texto">{{ t.revela }}</p>
+  </div>
+</section>
+
+<section class="numeros pad" aria-label="A clínica em números">
+  <ul role="list">
+    {% for n in t.numeros %}
+    <li class="revela"><b data-conta="{{ n.valor }}">{{ n.valor }}</b><span>{{ n.rotulo }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="principios pad" aria-labelledby="pr-t">
+  <h2 id="pr-t" class="titulo-sec">{{ t.principios_titulo }}</h2>
+  <ol class="principios-lista">
+    {% for s in t.principios %}
+    <li class="revela"><span aria-hidden="true">{{ '%02d' % loop.index }}</span><h3>{{ s.titulo }}</h3><p>{{ s.texto }}</p></li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="rt pad" aria-labelledby="rt-t">
+  {{ recorte(diretor, raiz, 'rt-foto') }}
+  <div class="rt-texto">
+    <p class="rotulo">Responsável técnica</p>
+    <h2 id="rt-t" class="titulo-sec">{{ diretor.nome }}</h2>
+    <p class="rt-frase">“{{ diretor.frase }}”</p>
+    <p class="rt-reg">{{ diretor.titulo }} · {{ diretor.crm }} · {{ diretor.rqe }}</p>
+    <p>{{ diretor.formacao }}</p>
+  </div>
+</section>
+
+{{ chamada(c, raiz) }}
+{% endblock %}

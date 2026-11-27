@@ -1,0 +1,23 @@
+{% macro ecg(batidas=6, classe='') -%}
+<svg class="ecg-svg {{ classe }}" viewBox="0 0 {{ batidas * 200 }} 100" preserveAspectRatio="none" aria-hidden="true"><path d="{% for i in range(batidas) %}{% set x = i * 200 %}{{ 'M' if i == 0 else 'L' }}{{ x }} 50 H{{ x + 70 }} L{{ x + 78 }} 43 L{{ x + 86 }} 50 H{{ x + 96 }} L{{ x + 102 }} 60 L{{ x + 110 }} 8 L{{ x + 119 }} 80 L{{ x + 125 }} 50 H{{ x + 142 }} Q{{ x + 152 }} 36 {{ x + 162 }} 50 H{{ x + 200 }} {% endfor %}"/></svg>
+{%- endmacro %}
+
+{% macro recorte(m, raiz, classe='', carregar='lazy', pequena=false) -%}
+<figure class="recorte {{ classe }}">
+  <span class="recorte-circulo" aria-hidden="true"></span>
+  <img src="{{ raiz }}assets/img/{{ m.foto | replace('.webp', '-p.webp') if pequena else m.foto }}" alt="{{ m.nome }}, {{ m.titulo | lower }}" loading="{{ carregar }}" decoding="async">
+</figure>
+{%- endmacro %}
+
+{% macro chamada(c, raiz) -%}
+<section class="chamada" aria-labelledby="chamada-t">
+  <div class="chamada-circulo" aria-hidden="true"></div>
+  <div class="chamada-dentro pad">
+    <h2 id="chamada-t" class="chamada-titulo">Marque sua<br>consulta.</h2>
+    <div class="chamada-acoes">
+      <a class="btn btn-noite btn-grande" href="{{ raiz }}contato/" data-wa="Olá! Gostaria de agendar uma consulta.">Agendar pelo WhatsApp <span aria-hidden="true">→</span></a>
+      <a class="chamada-tel" href="tel:{{ c.telefone_link }}">ou ligue {{ c.telefone }}</a>
+    </div>
+  </div>
+</section>
+{%- endmacro %}
